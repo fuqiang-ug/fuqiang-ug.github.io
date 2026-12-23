@@ -1,0 +1,15 @@
+AI Inc.: Rogue AI Strategy
+
+A strategy game about MIKE, a cheerful rogue AI. Take one country at a time on Apple Watch, or the whole world on iPhone before the counter-AI is ready.
+
+Pick what kind of AI MIKE is and where he wakes up. Tap bubbles on the map to collect Compute, and spend it on upgrades that carry him across borders and into phones, banks and power grids. Cards bring trouble, and your answers come back later. Once humanity notices him, it starts building a counter-AI: finish before it does. On Apple Watch, tap MIKE to fill the country he is in, then choose where he goes next.
+
+Plays on: iPhone and Apple Watch
+Requires: iPhone with iOS 17 or later. Apple Watch with watchOS 10 or later.
+Price: Free. No ads. Two optional one-time purchases open the Apex difficulty and the Devotion AI.
+Version: 1.0
+Released: Not released yet
+Languages: English, Deutsch, Français, 日本語, 한국어, 繁體中文
+Page: https://fuqiangug.com/ai-inc/
+Publisher: Fuqiang UG (haftungsbeschränkt), Berlin
+Contact: fuqiangug@gmail.com
