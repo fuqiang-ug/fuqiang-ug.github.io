@@ -1,0 +1,15 @@
+Dial Ten: Daily Trivia
+
+Ten trivia questions a day, made for Apple Watch. Tap an answer or dial in a number. The same ten for everyone, no clock, no ads, and it plays offline.
+
+Ten questions a day, the same for everyone. Some have four answers, some are this or that, and some ask for a number: turn the Digital Crown on Apple Watch, or drag on iPhone, until the flaps show your guess. Close guesses score too. After every answer the board flips over to one line worth knowing. Play each day to build a streak, which forgives one missed day in seven. The past seven days can be played for fun.
+
+Plays on: iPhone and Apple Watch
+Requires: iPhone with iOS 17 or later. Apple Watch with watchOS 10 or later.
+Price: Free. No ads and no in-app purchases.
+Version: 1.0
+Released: Not released yet
+Languages: English, Deutsch, Français, 日本語, 한국어, 繁體中文
+Page: https://fuqiangug.com/dial-ten/
+Publisher: Fuqiang UG (haftungsbeschränkt), Berlin
+Contact: fuqiangug@gmail.com
