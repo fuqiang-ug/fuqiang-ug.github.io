@@ -1,0 +1,15 @@
+Star Detective: Constellations
+
+Learn the constellations on Apple Watch, one story a night. Follow the clues across a painted sky and solve old mysteries. No ads, and it plays offline.
+
+Read the clue, turn the sky and tap the constellation it points to. Five clues solve a case, and then you find the same constellations again without their lines. After two misses an arrow shows the way. Every solved case turns its constellations into flash cards, and two small games make them stick. On Apple Watch the Digital Crown turns the sky; on iPhone you drag it.
+
+Plays on: iPhone and Apple Watch
+Requires: iPhone with iOS 17 or later. Apple Watch with watchOS 10 or later.
+Price: Free. No ads and no in-app purchases.
+Version: 1.0
+Released: Not released yet
+Languages: English, Deutsch, Français, 日本語, 한국어, 繁體中文
+Page: https://fuqiangug.com/constellations/
+Publisher: Fuqiang UG (haftungsbeschränkt), Berlin
+Contact: fuqiangug@gmail.com
